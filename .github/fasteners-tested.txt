@@ -1,4 +1,4 @@
 # Zuletzt mit Advanced Engineering Tools gepruefte Fasteners-Version (wird vom Workflow
 # fasteners-watch.yml gepflegt, nicht von Hand aendern)
-version=0.6.08
-commit=1bf77f734d1b2caf7b78987c18bdf0f2da6df360
+version=0.6.10
+commit=7e48c4e33ca441f99793f22a074e32de0906a168
